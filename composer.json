@@ -1,0 +1,22 @@
+{
+  "name": "your-vendor/laravel-sec-auditor",
+  "description": "Static security auditor for Laravel apps (supports Laravel 8-11). Scans codebase & views for common issues and suggests fixes.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.0",
+    "illuminate/support": "^8.0|^9.0|^10.0|^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "SecAuditor\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "SecAuditor\\SecAuditorServiceProvider"
+      ]
+    }
+  }
+}
